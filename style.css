@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #111122;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+header span,
+.hero span {
+    color: #a78bfa;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 55px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+button,
+.button {
+    display: inline-block;
+    background: #a78bfa;
+    color: #111;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover,
+.button:hover {
+    background: #c4b5fd;
+    transform: translateY(-3px);
+}
+
+#quizzes {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+#quizzes h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.quiz-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.quiz-card {
+    background: #17172a;
+    border: 1px solid #30304a;
+    padding: 35px 25px;
+    border-radius: 15px;
+    width: 280px;
+    max-width: 100%;
+    transition: 0.3s;
+}
+
+.quiz-card:hover {
+    transform: translateY(-5px);
+    border-color: #a78bfa;
+}
+
+.quiz-card h3 {
+    margin-bottom: 15px;
+}
+
+.quiz-card p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+#premium {
+    text-align: center;
+    background: #17172a;
+    border: 1px solid #a78bfa;
+    border-radius: 16px;
+    padding: 40px 20px;
+    margin: 40px 8%;
+}
+
+#premium h2 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+#premium p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+#quiz-panel {
+    text-align: center;
+    background: #17172a;
+    border-radius: 16px;
+    padding: 40px 20px;
+    margin: 40px 8%;
+}
+
+#quiz-panel h2 {
+    margin: 20px 0;
+}
+
+#quiz-panel button {
+    margin: 8px;
+}
+
+progress {
+    width: 85%;
+    max-width: 400px;
+    height: 18px;
+    accent-color: #a78bfa;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .quiz-card {
+        width: 100%;
+    }
+}
